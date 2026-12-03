@@ -17,7 +17,7 @@ html{scroll-behavior:auto}
 
 .video-section video {
   width: auto;
-  max-width: 50%;
+  max-width: 70%;
   max-height: 50vh;
   display: inline-block;
 }
